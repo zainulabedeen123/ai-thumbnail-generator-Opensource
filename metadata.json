@@ -1,0 +1,5 @@
+{
+  "name": "AI Thumbnail Generator",
+  "description": "An application that generates custom, eye-catching thumbnails for your content. Simply upload a photo, describe the style you want, add your text, and let AI create the perfect thumbnail for you using Gemini.",
+  "requestFramePermissions": []
+}
